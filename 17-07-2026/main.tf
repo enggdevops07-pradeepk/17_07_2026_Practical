@@ -4,7 +4,7 @@ resource "azurerm_resource_group" "rg1" {
 }
 
 resource "azurerm_resource_group" "rg2" {
-    name = "rg-practice2"
-    location = "westus"
+    name = "gendaswami"
+    location = "centralus"
 }
 
